@@ -1,0 +1,73 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/*
+.btn{
+    display: inline-block; para tranformar em botão
+    text-decoration: none;
+    font-family: ;
+    color: ;
+    font-weight: ;
+    padding: ;
+    background-color: ;
+    border-radius: ;
+
+quando passar o mouse em cima ter animação
+
+    . btn:hover {
+background-color: COR ;
+}
+    */
+
+body{
+    height: 1000px;
+}
+
+.box{
+    width: 200px;
+    height: 200px;
+    border: 2px solid #000000;
+}
+
+.cabecalho{
+    width: 100%;
+    height: 150px;
+    background-color: darkblue;
+}
+
+.box1{
+    background-color: green;
+    /* position: absolute;
+    top: 150px;
+    left: 150px; */
+    float: left;
+    width: 30%;
+}
+
+.box2{
+    background-color: yellow;
+    /*position: absolute;
+    top: 200px;
+    left: 200px;
+    z-index: -1;*/
+    float: left;
+    width: 40%;
+}
+
+.box3{
+    background-color: red;
+    /*position: absolute;
+    top: 250px;
+    left: 250px;*/
+    float: left;
+    width: 30%;
+}
+
+.rodape{
+    width: 100%;
+    height: 1000px;
+    background-color: #222;
+    clear: both;
+}
